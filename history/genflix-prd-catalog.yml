@@ -1,7 +1,7 @@
 url: https://prd.genflix.co.id/catalog/v1.0/showCategories?page=1&perPage=20
 status: up
 code: 200
-responseTime: 341
-lastUpdated: 2027-01-01T03:36:28.365Z
+responseTime: 288
+lastUpdated: 2027-01-02T03:11:13.116Z
 startTime: 2023-07-18T08:35:23.000Z
 generator: Upptime <https://github.com/upptime/upptime>
